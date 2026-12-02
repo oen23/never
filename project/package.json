@@ -1,0 +1,16 @@
+{
+  "name": "sequelize-articles",
+  "version": "1.0.0",
+  "description": "Вариант 1. Новостной портал: Category 1:N Article (Next.js + Sequelize)",
+  "main": "models/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "seed": "node seed.js",
+    "queries": "node queries.js",
+    "start": "node seed.js && node queries.js"
+  },
+  "dependencies": {
+    "sequelize": "^6.37.5",
+    "sqlite3": "^5.1.7"
+  }
+}
